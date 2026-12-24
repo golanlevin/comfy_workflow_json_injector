@@ -1,6 +1,6 @@
 # ComfyUI PNG Workflow Injector
 
-*Inject a ComfyUI workflow JSON into the metadata of a PNG screenshot, so ComfyUI can load the workflow when the image is dragged in.*
+*This script injects a ComfyUI workflow JSON into the metadata of a PNG screenshot, so that ComfyUI can load the workflow directly when the image is dragged in.*
 
 ---
 
